@@ -1,6 +1,6 @@
 The Web Mercator projection (also known as EPSG:3857, WGS 84 Web Mercator, or Spherical Mercator) is a widely used projection for online mapping services like Google Maps, OpenStreetMap, and Bing Maps. It's a variation of the standard Mercator projection that simplifies computations by treating the Earth as a sphere for projection purposes, even though the underlying geographic coordinates are based on the WGS84 ellipsoid.
 
-Here are the formulas to convert latitude ($\phi$) and longitude ($\lambda$) (in degrees) to Web Mercator projected coordinates ($x$ and $y$ in meters):
+Here are the formulas to convert latitude ($\phi$) and longitude ($\lambda$) (in degrees) to Web Mercator projected coordinates ($X$ and $Y$ in meters):
 
 **Constants:**
 
